@@ -1,0 +1,5 @@
+game
+*.o
+*.blend1
+.claude/
+main/
